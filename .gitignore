@@ -1,0 +1,14 @@
+node_modules/
+dist/
+release/
+server/data/backups/
+server/data/journal/
+server/data/logs/
+server/data/cache/
+server/data/exports/
+server/data/snapshots/
+server/data/*.ndjson
+server/data/wake-v6-store.json
+server/data/wake-v6-store.json.*
+server/data/publishing-queue.json
+.env
